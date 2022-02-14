@@ -23,6 +23,23 @@ The images will have all the same name with a number extension e.g. *my-scanns_[
 
 After scanning is finished you can start an OCR-Process which will create searchable a PDF-Document from your scanned images.
 
+## The Config Menu
+
+### Image enhancement
+In the Settings Dialog you can define some image enhancement settings.
+These settings are stored and used automatically used for each scanned image.
+
+To define this enhancement values you have to start a scan process first.
+Then you scan an image and do your settings.
+
+### OCR
+If you want to start an OCR-Process, you can enable it here.
+
+Sometimes you want to select a region of a page, you can do that with the crop tool.
+Draw a rectangle over the region you want and save the values.
+
+The Crop-Process will use this values for all pages!
+
 ## The Scan Process
 1. If the tool found a scanner it is listed in the scanner section
 2. Select a scan mode Black and White, Gray or Color
@@ -33,4 +50,5 @@ After scanning is finished you can start an OCR-Process which will create search
 7. Scan your document by using the Scan to Folder Button
 8. Stop the scan process, after you have scanned all pages
 
-
+During the scan process all images have the same name.  
+If you want different names you have to stop first, change the name and start again 
