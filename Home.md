@@ -4,7 +4,7 @@ Scan2Folder is a small program especially for HP-MFP CM1312 printers.
 But this program may work with other HP-MFP printers as well.
 
 The HP-MFP printers are network printers with a nice feature so called: Print to Folder.
-This feature has his own button but if you are using Linux this feature unfortunately is not available.
+This feature has his own button, but if you are using Linux this feature unfortunately is not available.
 
 But with this tool you can use this button with Linux as well.
  
@@ -16,9 +16,10 @@ So if you want to scan a document its very useful when the document is stored on
 ## What does this tool do?
 This tool connects your scanner with your PC.
 
-**NOTE:** Assumed your HP-MFP device is correct configured on your box with the sane backend. 
+**NOTE:** Assumed your HP-MFP device is correct configured on your box with the *sane* backend. 
 
 When you are using the Scan to Folder feature, all the images are stored in a folder on your computer.
 The images will have all the same name with a number extension e.g. *my-scanns_[1 .. n].png*.
 
+After scanning is finished you can start an OCR-Process which will create searchable a PDF-Document from your scanned images.
   
