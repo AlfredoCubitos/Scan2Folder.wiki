@@ -13,4 +13,11 @@ Especially network printers may not live in the same room where your computer li
 
 So if you want to scan a document its very useful when the document is stored on your computer anyway.
 
+## What does this tool do?
+This tool connects your scanner with your PC.
+**NOTE:** assumed your HP-MFP device is correct configured on you box with the sane backend. 
+
+When you are using the Scan to Folder feature, all the images are stored in a folder on your computer.
+The images will have all the same name with a number extension.
+
   
