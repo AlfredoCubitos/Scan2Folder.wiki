@@ -10,6 +10,7 @@ But with this tool you can use this button with Linux as well.
  
 ## What is this feature for?
 Especially network printers may not live in the same room where your computer lives or they are not directly connected with your PC anyhow.
+
 So if you want to scan a document its very useful when the document is stored on your computer anyway.
 
   
