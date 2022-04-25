@@ -13,9 +13,9 @@ But with this tool you can use this button with Linux as well.
 
 ### Image enhancement
 In the Settings Dialog you can define some image enhancement settings.
-These settings are stored and used automatically used for each scanned image.
+These settings are stored and used automatically for each image you scan.
 
-To define this enhancement values you have to start a scan process first.
+To set this enhancement values you have to start a scan process first.
 Then you scan an image and do your settings.
 
 ### OCR
