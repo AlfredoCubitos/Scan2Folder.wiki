@@ -19,7 +19,13 @@ To set this enhancement values you have to start a scan process first.
 Then you scan an image and do your settings.
 
 ### OCR
-If you want to start an OCR-Process, you can enable it here.
+If you want to start an OCR-Process, you have to enable it in the settings menu.
+
+The OCR-Process will do the following:
+* Deskew the page
+* Crop the image
+* Check orientation 
+* Make a searchable PDF
 
 Sometimes you want to select a region of a page, you can do that with the crop tool.
 Draw a rectangle over the region you want and save the values.
